@@ -16,8 +16,8 @@ Now under that, you can add the following parameters:
 | `data: ` | `Integer` | `0` | Set the custom model data of the coin for custom textures. |
 | `glow: ` | `Boolean` | `false` | Adds an enchanted effect to the coin. |
 | `sound: ` | `String` | `"ITEM_ARMOR_EQUIP_GOLD"` | The sound to play when coins is picked up. |
-| `pitch: ` | `Float` | `0.8` | The pitch the sound plays at when picked up. |
-| `worth: ` | `Double` | `[1.0, 1.0]` | The value of the coin will be random between those two number. |
+| `pitch: ` | `Float` | `0.5` | The pitch the sound plays at when picked up. |
+| `worth: ` | `List<Double>` | `[1.0, 1.0]` | The value of the coin will be random between those two number. |
 | `stack: ` | `Boolean` | `true` | Whether the coins should stack or be loose from each other on the ground. |
 | `skull: ` | `String` | `null` | Overrides `item` when set. Will use a skull with given texture. |
 
