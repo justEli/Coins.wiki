@@ -12,10 +12,10 @@ Now under that, you can add the following parameters:
 
 | Name | Type | Default _(when not given)_ | Description |
 |-|-|-|-|
-| `item: ` | `String` | `"GOLD_NUGGET"` | Sets the material of the coin. |
+| `item: ` | `String` (to [`Material`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)) | `"GOLD_NUGGET"` | Sets the material of the coin. |
 | `data: ` | `Integer` | `0` | Set the custom model data of the coin for custom textures. |
 | `glow: ` | `Boolean` | `false` | Adds an enchanted effect to the coin. |
-| `sound: ` | `String` | `"ITEM_ARMOR_EQUIP_GOLD"` | The sound to play when coins is picked up. |
+| `sound: ` | `String` (to [`Sound`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)) | `"ITEM_ARMOR_EQUIP_GOLD"` | The sound to play when coins is picked up. |
 | `pitch: ` | `Float` | `0.5` | The pitch the sound plays at when picked up. |
 | `worth: ` | `List<Double>` | `[1.0, 1.0]` | The value of the coin will be random between those two number. |
 | `stack: ` | `Boolean` | `true` | Whether the coins should stack or be loose from each other on the ground. |
