@@ -1,4 +1,10 @@
-This page is about the `display` section in the config.yml. There are currently three sections in `display`: `currency`, `deposit` and `withdraw`. Now, it is important to note that values from around the config can be used for setting an option. For example: `${naming.currency}` means that it will get the `String` value in the config from: 
+This page is about the `display` section in the config.yml. There are currently three sections in `display`: 
+
+* `currency`, 
+* `deposit` and 
+* `withdraw`. 
+
+Now, it is important to note that values from around the config can be used for setting an option. For example: `${naming.currency}` means that it will get the `String` value in the config from: 
 ```yml
 naming:
   currency: HERE
