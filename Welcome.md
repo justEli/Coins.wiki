@@ -1,5 +1,9 @@
-## Welcome to the wiki of Coins
+# Welcome to the wiki of Coins
 
+## Support
+You can get support by replying to the Discussion post of the resource on Spigot, or by joining [this Discord server](https://discord.gg/fVwCETj).
+
+## Default config
 The default config, split into sections:
 ```yml
 # # # # # # # # # # # # # # # # # # # # # # # # # #
