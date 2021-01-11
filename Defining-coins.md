@@ -20,6 +20,7 @@ Now under that, you can add the following parameters:
 | `worth: ` | `List<Double>` | `[1.0, 1.0]` | The value of the coin will be random between those two number. |
 | `stack: ` | `Boolean` | `true` | Whether the coins should stack or be loose from each other on the ground. |
 | `skull: ` | `String` | `null` | Overrides `item` when set. Will use a skull with given texture. |
+| `uuid: ` | `UUID` | `null` | A fixed unique ID for the coin. Can be useful for other plugins. |
 
 ## Examples
 Very simple coin called `Bronze` that is made from a sunflower and worth between 3 and 8 when picked up.
