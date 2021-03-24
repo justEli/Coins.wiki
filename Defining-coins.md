@@ -22,7 +22,7 @@ Now under that, you can add the following parameters:
 | `skull: ` | `String` | `null` | Overrides `item` when set. Will use a skull with given texture. |
 | `uuid: ` | `UUID` | `null` | A fixed unique ID for the coin. Can be useful for other plugins. |
 | `color: ` | `String` | `6dd47e` | The color that is used for the display name in a (withdrawn) coin item. |
-| `show: ` | `Boolean` | `false` | Show the value of a coin as a hologram above a coin on the ground. |
+| `hologram: ` | `Boolean` | `false` | Show the value of a coin as a hologram above a coin on the ground. |
 
 ## Examples
 Very simple coin called `Bronze` that is made from a sunflower and worth between 3 and 8 when picked up.
