@@ -17,11 +17,12 @@ Now under that, you can add the following parameters:
 | `glow: ` | `Boolean` | `false` | Adds an enchanted effect to the coin. |
 | `sound: ` | `String` (to [`Sound`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)) | `"ITEM_ARMOR_EQUIP_GOLD"` | The sound to play when coins is picked up. |
 | `pitch: ` | `Float` | `0.5` | The pitch the sound plays at when picked up. |
-| `worth: ` | `List<Double>` | `[1.0, 1.0]` | The value of the coin will be random between those two number. |
+| `value: ` | `List<Double>` | `[1.0, 1.0]` | The value of the coin will be random between those two number. |
 | `stack: ` | `Boolean` | `true` | Whether the coins should stack or be loose from each other on the ground. |
 | `skull: ` | `String` | `null` | Overrides `item` when set. Will use a skull with given texture. |
 | `uuid: ` | `UUID` | `null` | A fixed unique ID for the coin. Can be useful for other plugins. |
-| `color: ` | `String` | `6dd47e` | The color that is used for the name in a (withdrawn) coin item. |
+| `color: ` | `String` | `6dd47e` | The color that is used for the display name in a (withdrawn) coin item. |
+| `show: ` | `Boolean` | `false` | Show the value of a coin as a hologram above a coin on the ground. |
 
 ## Examples
 Very simple coin called `Bronze` that is made from a sunflower and worth between 3 and 8 when picked up.
