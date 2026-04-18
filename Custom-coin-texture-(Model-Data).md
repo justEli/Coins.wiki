@@ -74,4 +74,4 @@ In-game, run `/coins reload`. Load the resource pack, and you will see the custo
 - If you want make your coin object smaller, then use something like Photoshop and increase the canvas size of the image. For me, my coin is 32x32 but I set my canvas size to 100x100 and was perfect for me.
 
 
-Thanks to OasisAvatar.
+Thanks to [OasisAvatar](https://www.spigotmc.org/members/oasisavatar.1903622/) and [ApoCalipsiS](https://www.spigotmc.org/members/apocalipsis.715316/).
