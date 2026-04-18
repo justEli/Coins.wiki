@@ -1,6 +1,30 @@
 # Minecraft 1.21.4 and up
 
-Work in progres...
+The process is almost the same as before 1.21.4, which can be found down this page. The only thing that is different, is the content and location of gold_nugget.json. Create this at `assets/minecraft/items/gold_nugget.json` with the following:
+
+```json
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "fallback": {
+      "type": "model",
+      "model": "item/gold_nugget"
+    },
+    "entries": [
+      {
+        "threshold": 1237777.0,
+        "model": {
+          "type": "model",
+          "model": "minecraft:item/coin"
+        }
+      }
+    ]
+  }
+}
+```
+
+Follow all the other steps of the next paragraph, except for the creation of gold_nugget.json.
 
 # Before Minecraft 1.21.4
 
@@ -13,7 +37,6 @@ If you have a resource pack already, go to `\assets\minecraft\textures\item` and
   "parent": "minecraft:item/generated",
   "textures": {
     "layer0": "minecraft:item/coin"
-
   }
 }
 ```
@@ -37,6 +60,9 @@ In the same place, make a new JSON document and call it gold_nugget.json. Copy a
 ```
 
 Go to the Coins plugin folder and open the config.yml. Should be \plugins\Coins\config.yml. Change `coin-item: 'sunflower'` to `coin-item: 'gold_nugget'`. Change `custom-model-data: 0` to `custom-model-data: 1237777`. Then save!
+```yaml
+custom-model-data: 1237777
+```
 
 In-game, run `/coins reload`. Load the resource pack, and you will see the custom textures.
 
