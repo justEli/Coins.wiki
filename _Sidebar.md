@@ -1,0 +1,1 @@
+[View config.yml with explanation](https://github.com/justEli/Coins/blob/master/src/main/resources/config.yml)
