@@ -8,6 +8,6 @@ To use this texture, you need to scroll down to `For Developers:` and copy the v
 - `skull-texture: 'http://textures.minecraft.net/texture/bf75d1b785d18d47b3ea8f0a7e0fd4a1fae9e7d323cf3b138c8c78cfe24ee59'`
 - `skull-texture: 'bf75d1b785d18d47b3ea8f0a7e0fd4a1fae9e7d323cf3b138c8c78cfe24ee59'`
 
-And here is the result after doing `/coins drop <player> 20 3`.
+And here is the result after doing `/coins reload` and `/coins drop <player> 20 3`.
 
 <img width="611" height="369" alt="image" src="https://github.com/user-attachments/assets/66b05a61-aa1c-40f0-b485-6f9188052a83" />
