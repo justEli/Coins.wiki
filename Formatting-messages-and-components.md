@@ -28,6 +28,12 @@ As the [minimessage documentation](https://docs.papermc.io/adventure/minimessage
 
 <img width="137" height="29" alt src="https://github.com/user-attachments/assets/72b27f47-3d7a-45fb-904b-1886526ae11c" />
 
+
+### Head pickup message
+`pickup-message: '<up>↑ <white><head:9f2143d0-349c-4d4b-b0ae-9013f39a59dd> <money>{amount}'`
+
+<img width="124" height="34" alt="afbeelding" src="https://github.com/user-attachments/assets/dbd43bec-8b08-4180-885e-8e4f7c62b4c7" />
+
 ### Gradient
 `withdrawn-coin-names.plural: '<#f9e76d>{amount} <gradient:#e39a33:#f9ce64>Coins'`
 
