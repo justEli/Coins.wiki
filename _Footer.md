@@ -6,7 +6,6 @@
 ## Metrics
 * bStats: https://bstats.org/plugin/bukkit/Coins/831
 
-## Donate
-* Stripe (Card, etc.): https://donate.stripe.com/fZe8y1bxr8EV7cYdQQ
-* Bitcoin: 1H2ZvuceFzFzpaJxzfp7sjLBUuXNtG1YAz
-* PayPal: https://paypal.me/justeli/5
+## Support
+* Donate: https://plugin.coins.community/
+* Discord: https://plugin.coins.community/discord
